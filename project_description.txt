@@ -15,7 +15,7 @@
 
 3. KEY FEATURES TO IMPLEMENT:
    A. AUTHENTICATION SYSTEM (Existing)
-      - Password validation (length, digits, no letters, no spaces).
+      - Password validation (length, digits, letters, no spaces).
       - Account locking after 3 failed attempts.
       - Password recovery via Security Questions or OTP.
 
