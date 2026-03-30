@@ -1,0 +1,38 @@
+# PROJECT: SECURE PERSONAL SECRET VAULT
+# ----------------------------------------
+# A Python-based authentication and private data storage system.
+
+1. PROJECT OVERVIEW:
+   Build a CLI application that allows users to sign up, log in using 
+   passwords/security questions, and manage a private 'vault' of 
+   sensitive notes or passwords.
+
+2. CORE COMPONENTS:
+   - user.py: Contains the User class (Identity, Security, and Vault).
+   - main.py: The entry point (Menu, Login Logic, and Persistence).
+   - users.pck: Binary file to store user objects using 'pickle'.
+   - questions.txt: Text file containing security questions for recovery.
+
+3. KEY FEATURES TO IMPLEMENT:
+   A. AUTHENTICATION SYSTEM (Existing)
+      - Password validation (length, digits, no letters, no spaces).
+      - Account locking after 3 failed attempts.
+      - Password recovery via Security Questions or OTP.
+
+   B. VAULT SYSTEM (New)
+      - User.vault: A dictionary attribute to store secrets {Title: Content}.
+      - add_secret(): Method to input and save a new secret.
+      - view_secrets(): Method to display all secrets for the current user.
+      - delete_secret(): Method to remove a secret by its Title.
+
+4. LOGIC FLOW:
+   - [Start] -> Load users from users.pck.
+   - [Menu] -> 1. Sign Up | 2. Log In | 3. Forgot Password.
+   - [If Authenticated] -> Enter 'Vault Dashboard'.
+   - [Dashboard] -> 1. View Vault | 2. Add Secret | 3. Delete Secret | 4. Logout.
+   - [Logout/Exit] -> Save all user objects back to users.pck.
+
+5. MINI CHALLENGES FOR GROWTH:
+   - Level 1: Add a 'Change Password' option inside the Dashboard.
+   - Level 2: Add an 'Admin' account that can unblock locked users.
+   - Level 3: Use the 'os' module to clear the console for a cleaner UI.
